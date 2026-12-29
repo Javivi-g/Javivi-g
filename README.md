@@ -1,16 +1,39 @@
-## Hi there 👋
+# Javier Guerra
 
-<!--
-**Javivi-g/Javivi-g** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Ingeniería en Informática, UTEM (en proceso de titulación) · Santiago, Chile**
 
-Here are some ideas to get you started:
+Me interesan los datos, la calidad de software y la nube. Hice mi práctica en FollowUP, validando datos y auditando la precisión de un sistema de visión computacional para retail.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Proyectos destacados
+
+**[NubeTransfer](https://github.com/Javivi-g/nubetransfer)** · Transferencias bancarias con microservicios en AWS que no pierden ni duplican dinero cuando algo falla. Proyecto en equipo; estuve a cargo del desarrollo técnico y del despliegue.
+`Java` `Spring Boot` `PostgreSQL` `Docker` `AWS` `CloudFormation`
+
+**[Laboratorios de Data Science](https://github.com/Javivi-g/laboratorios-data-science)** · Limpieza de datos, análisis exploratorio y regresión.
+`Python` `pandas` `scikit-learn`
+
+## Otros proyectos
+
+**HuellaConecta** · App móvil para adopción de mascotas, con roles de usuario y administración de solicitudes.
+`Ionic` `Angular` `TypeScript` `Firebase`
+
+**MIAL** · Proyecto de título en equipo: web que pronostica accidentes laborales. Me enfoqué en pruebas y detección de errores.
+`Python` `FastAPI` `scikit-learn` `React`
+
+**Orquestador de pentesting con IA** · Proyecto en equipo para una empresa. Integré el backend con el frontend y corregí errores de conexión.
+`Python` `FastAPI` `React` `TypeScript`
+
+## Tecnologías que he usado
+
+| Área | Herramientas |
+|---|---|
+| Lenguajes | Python, SQL, Java, TypeScript, Bash |
+| Datos | pandas, NumPy, scikit-learn, matplotlib |
+| Web y móvil | FastAPI, Spring Boot, React, Angular, Ionic |
+| Bases de datos | PostgreSQL, Firebase |
+| Nube | AWS (VPC, EC2, IAM, RDS, S3, SQS, Lambda), CloudFormation |
+| Herramientas | Docker, Nginx, Git, GitHub Actions, Postman |
+
+## Contacto
+
+jguerras.job@gmail.com
