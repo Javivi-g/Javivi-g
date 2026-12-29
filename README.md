@@ -1,6 +1,6 @@
 # Javier Guerra
 
-**Ingeniería en Informática, UTEM (en proceso de titulación) · Santiago, Chile**
+**Ingeniería en Informática, UTEM · Santiago, Chile**
 
 Me interesan los datos, la calidad de software y la nube. Hice mi práctica en FollowUP, validando datos y auditando la precisión de un sistema de visión computacional para retail.
 
