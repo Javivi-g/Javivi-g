@@ -17,8 +17,8 @@ Me interesan los datos, la calidad de software y la nube. Hice mi práctica en F
 **HuellaConecta** · App móvil para adopción de mascotas, con roles de usuario y administración de solicitudes.
 `Ionic` `Angular` `TypeScript` `Firebase`
 
-**MIAL** · Proyecto de título en equipo: web que pronostica accidentes laborales. Me enfoqué en pruebas y detección de errores.
-`Python` `FastAPI` `scikit-learn` `React`
+**MIAL** · Proyecto de título en equipo: web que pronostica accidentes laborales a partir de archivos Excel. Participé en la limpieza de los datos, la elección del modelo y las pruebas.
+`Python` `pandas` `scikit-learn` `FastAPI` `React`
 
 **Orquestador de pentesting con IA** · Proyecto en equipo para una empresa. Integré el backend con el frontend y corregí errores de conexión.
 `Python` `FastAPI` `React` `TypeScript`
