@@ -37,4 +37,4 @@ Me interesan los datos, la calidad de software y la nube. Hice mi práctica en F
 
 ## Contacto
 
-jguerras.job@gmail.com
+[LinkedIn](https://www.linkedin.com/in/javier-guerra-saavedra) · jguerras.job@gmail.com
