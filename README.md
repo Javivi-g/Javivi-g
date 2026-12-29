@@ -9,13 +9,13 @@ Me interesan los datos, la calidad de software y la nube. Hice mi práctica en F
 **[NubeTransfer](https://github.com/Javivi-g/nubetransfer)** · Transferencias bancarias con microservicios en AWS que no pierden ni duplican dinero cuando algo falla. Proyecto en equipo; estuve a cargo del desarrollo técnico y del despliegue.
 `Java` `Spring Boot` `PostgreSQL` `Docker` `AWS` `CloudFormation`
 
+**[HuellaConecta](https://github.com/Javivi-g/huellaconecta)** · App móvil para adopción de mascotas, con roles de usuario y administración de solicitudes.
+`Ionic` `Angular` `TypeScript` `Firebase`
+
 **[Laboratorios de Data Science](https://github.com/Javivi-g/laboratorios-data-science)** · Limpieza de datos, análisis exploratorio y regresión.
 `Python` `pandas` `scikit-learn`
 
 ## Otros proyectos
-
-**HuellaConecta** · App móvil para adopción de mascotas, con roles de usuario y administración de solicitudes.
-`Ionic` `Angular` `TypeScript` `Firebase`
 
 **MIAL** · Proyecto de título en equipo: web que pronostica accidentes laborales a partir de archivos Excel. Me enfoqué en pruebas y detección de errores, y también participé en la limpieza de los Excel y en la elección del modelo.
 `Python` `pandas` `scikit-learn` `FastAPI` `React`
