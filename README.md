@@ -28,6 +28,7 @@ Me interesan los datos, la calidad de software y la nube. Hice mi práctica en F
 | Área | Herramientas |
 |---|---|
 | Lenguajes | Python, SQL, Java, TypeScript, Bash |
+| Vistos en ramos | C, C++, programación orientada a objetos, estructuras de datos, redes y sistemas operativos |
 | Datos | pandas, NumPy, scikit-learn, matplotlib |
 | Web y móvil | FastAPI, Spring Boot, React, Angular, Ionic |
 | Bases de datos | PostgreSQL, Firebase |
